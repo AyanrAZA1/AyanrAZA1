@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 200" role="img" aria-label="Ayan Raza, full-stack developer, Java and React">
+  <rect width="900" height="200" rx="14" fill="#0b1f1c"/>
+  <rect x="48" y="58" width="6" height="84" rx="3" fill="#2dd4a7"/>
+  <text x="78" y="104" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="50" font-weight="600" fill="#f2fbf8">Ayan Raza</text>
+  <text x="80" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#9fd8c8">Full-stack developer: Java, Spring Boot, React</text>
+  <g font-family="Consolas, Menlo, monospace" font-size="15" fill="#5fae9a">
+    <text x="640" y="82">@GetMapping("/hello")</text>
+    <text x="640" y="106">String hello() {</text>
+    <text x="660" y="130">return "Welcome";</text>
+    <text x="640" y="154">}</text>
+  </g>
+</svg>
